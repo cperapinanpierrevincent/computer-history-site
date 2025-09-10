@@ -1,0 +1,100 @@
+/* Page look */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f6f8fb;
+  color: #1f2937;
+}
+
+.site-header, .site-footer {
+  background: #111827;
+  color: #fff;
+  text-align: center;
+  padding: 16px 12px;
+}
+
+.site-header h1 { margin: 0 0 6px; }
+
+main.timeline {
+  max-width: 760px;
+  margin: 20px auto;
+  padding: 0 12px;
+  position: relative;
+}
+
+/* Vertical line */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 18px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #cbd5e1;
+}
+
+/* Milestone card */
+.m-card {
+  position: relative;
+  margin: 16px 0 20px 36px;
+  background: #fff;
+  border-left: 4px solid #2563eb;
+  border-radius: 10px;
+  padding: 12px 14px;
+  box-shadow: 0 6px 18px rgba(2, 27, 74, 0.08);
+}
+
+/* Dot on the line */
+.m-card::before {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 18px;
+  width: 14px;
+  height: 14px;
+  border: 3px solid #2563eb;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.m-title {
+  margin: 0;
+  color: #2563eb;
+  font-size: 1.1rem;
+}
+
+.m-year {
+  font-weight: bold;
+  color: #334155;
+  margin: 4px 0 6px;
+}
+
+.m-brief { margin: 6px 0; color: #475569; }
+
+.m-actions { margin-top: 8px; }
+
+button.toggle {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #2563eb;
+  background: #fff;
+  cursor: pointer;
+}
+
+button.toggle:hover { background: #eff6ff; }
+
+.m-impact {
+  display: none;          /* hidden by default; shown when toggled */
+  margin-top: 8px;
+  border-top: 1px dashed #cbd5e1;
+  padding-top: 6px;
+  color: #0f172a;
+}
+
+.count {
+  max-width: 760px;
+  margin: 4px auto 24px;
+  padding: 0 12px;
+  color: #64748b;
+}
